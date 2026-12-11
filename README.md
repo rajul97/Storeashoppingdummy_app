@@ -1,6 +1,6 @@
 # Storea: Product Catalogue and Cart (React Native + Redux Toolkit)
 
-**A React Native shopping app that loads products from a REST API, shows details in a modal, and manages a cart with a live total using Redux Toolkit.**
+A React Native shopping app that loads products from a REST API, shows details in a modal, and manages a cart with a live total using Redux Toolkit.
 
 ![React Native](https://img.shields.io/badge/React_Native-0.72-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Redux](https://img.shields.io/badge/Redux_Toolkit-2.2-764ABC?style=flat-square&logo=redux&logoColor=white)
@@ -35,7 +35,7 @@ Src/
 └── Assets/Animation/     Lottie JSON files
 ```
 
-Data flow: `HomeScreen` → Axios GET → `ProductList` → user taps **Add** → `dispatch(addToCart(product))` → `Cart` reads state with `useSelector` and computes the total.
+Data flow: `HomeScreen` → Axios GET → `ProductList` → user taps Add → `dispatch(addToCart(product))` → `Cart` reads state with `useSelector` and computes the total.
 
 ## Run it locally
 
@@ -54,4 +54,4 @@ React Native 0.72 · Redux Toolkit · React Redux · Axios · React Navigation �
 
 ---
 
-**[Rajul Gupta](https://github.com/rajul97)** · React Native developer, 2024
+[Rajul Gupta](https://github.com/rajul97) · React Native developer, 2024
